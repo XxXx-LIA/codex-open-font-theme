@@ -1,6 +1,6 @@
 # Codex Open Font Theme
 
-A portable Codex skill for Windows that installs an official open-source bilingual font stack and generates matching light and dark Codex theme import codes.
+NTR: How to give your Codex the Claude aesthetic? A portable Codex skill for Windows that installs an official open-source bilingual font stack and generates matching light and dark Codex theme import codes.
 
 ## Give this repository to an Agent
 
